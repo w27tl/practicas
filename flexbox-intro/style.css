@@ -2,8 +2,18 @@
     background-color: lightcoral;
     border: 2px solid black;
     padding: 20px;
+    flex:1;
+}
+
+.caja.grande {
+    flex-grow: 2;
 }
 
 .contenedor {
     display: flex;
+}
+
+.caja.pequena {
+    flex-shrink: 0;
+    flex-basis:300px;
 }
