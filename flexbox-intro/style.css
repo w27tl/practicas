@@ -11,6 +11,8 @@
 
 .contenedor {
     display: flex;
+    flex-direction: column;
+    height: 700px;
 }
 
 .caja.pequena {
